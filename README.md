@@ -13,7 +13,7 @@ Kho lưu trữ mã nguồn và kết quả thực nghiệm **Tháng 3 (Phase 3)*
 
 | Hạng mục | Nội dung chi tiết |
 | :--- | :--- |
-| **Sinh viên thực hiện** | Nguyễn Mạnh Dũng (Khoa CNTT – Trường Đại học Đại Nam) |
+| **Sinh viên thực hiện** | Nguyễn Mạnh Dũng (Khoa CNTT – Trường Đại học Mở Hà Nội) |
 | **Đơn vị thực tập** | Công ty Cổ phần Videa EdTech |
 | **Giai đoạn** | Tháng thứ 3 – Phase 3 (Nghiên cứu Mạng Neural trong nhận dạng ảnh) |
 | **Công cụ & Hạ tầng** | Python, PyTorch, Torchvision, Hugging Face Transformers, Matplotlib, Google Colab (NVIDIA T4 GPU) |
